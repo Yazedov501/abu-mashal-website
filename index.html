@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أبو مشعل | لكتابة الخطابات والمعاريض ورفع الشكاوى</title>
+    <!-- تحميل Tailwind CSS لضمان سهولة التعديل والتجاوبية -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* تعريف الخط الأساسي - Inter لضمان وضوح القراءة */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f8f8;
+        }
+        /* تدرج لوني للخلفية الرئيسية (Hero Section) يرمز للاحترافية */
+        .hero-bg {
+            background: linear-gradient(180deg, #1A4D2E 0%, #357a48 100%);
+        }
+        /* تخصيص زر الاتصال */
+        .cta-button {
+            background-color: #FBC02D; /* لون ذهبي بارز */
+            color: #1A4D2E;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(251, 192, 45, 0.4);
+        }
+        .cta-button:hover {
+            background-color: #f7a810;
+            transform: scale(1.05);
+        }
+        /* تصميم خاص لبطاقات الخدمات */
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم التنقل (Navigation) - ثابت في الأعلى للموقع -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-[#1A4D2E] border-b-4 border-[#FBC02D] pb-1">أبو مشعل</a>
+            <nav class="hidden md:flex space-x-6 space-x-reverse">
+                <a href="#services" class="text-gray-600 hover:text-[#357a48] font-medium">الخدمات</a>
+                <a href="#process" class="text-gray-600 hover:text-[#357a48] font-medium">كيف نعمل</a>
+                <a href="#contact" class="text-gray-600 hover:text-[#357a48] font-medium">تواصل معنا</a>
+            </nav>
+            <a href="tel:0553630695" class="hidden md:block bg-[#D32F2F] text-white px-4 py-2 rounded-full text-sm hover:bg-red-700 transition duration-300">
+                اتصال سريع
+            </a>
+        </div>
+    </header>
+
+    <!-- قسم البطل (Hero Section) - العنوان الرئيسي والجاذب -->
+    <section class="hero-bg text-white py-20 md:py-32 text-center">
+        <div class="container mx-auto px-4">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-4 leading-tight">
+                معروضك بأسلوب "مختصر ومؤثر"
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 font-light text-gray-200">
+                أبو مشعل: دقة في الصياغة، سرعة في الإنجاز، وخدمة الرفع الإلكتروني.
+            </p>
+            <!-- زر Call to Action بارز -->
+            <a href="https://wa.me/966553630695" target="_blank" class="cta-button inline-block text-xl font-bold py-3 px-10 rounded-full">
+                ابدأ معروضك الآن عبر الواتساب
+            </a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات الأساسية (Services) - التركيز على نقاط القوة -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-12 text-[#1A4D2E]">
+                لماذا أبو مشعل هو خيارك الأفضل؟
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                
+                <!-- الميزة 1: جودة الصياغة والفهم الدقيق -->
+                <div class="service-card bg-gray-50 p-8 rounded-xl border-t-4 border-[#1A4D2E] shadow-lg">
+                    <span class="text-4xl inline-block mb-4 text-[#FBC02D]">💡</span>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">
+                        فهم كامل للطلب وكتابة احترافية
+                    </h3>
+                    <p class="text-gray-600">
+                        نضمن لك أن يكون خطابك موجزاً، خالياً من الأخطاء القانونية واللغوية، ويحتوي على النقاط الجوهرية التي تخدم قضيتك بوضوح تام.
+                    </p>
+                </div>
+
+                <!-- الميزة 2: سهولة الرفع والخدمة الإلكترونية -->
+                <div class="service-card bg-gray-50 p-8 rounded-xl border-t-4 border-[#1A4D2E] shadow-lg">
+                    <span class="text-4xl inline-block mb-4 text-[#FBC02D]">💻</span>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">
+                        إنجاز ورفع إلكتروني موثوق
+                    </h3>
+                    <p class="text-gray-600">
+                        لا داعي للقلق بشأن المنصات الحكومية. بعد الكتابة، يمكننا رفع المعروض أو الشكوى إلكترونياً نيابةً عنك لضمان وصولها بالشكل الصحيح.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم عملية العمل (Process) - بناء الثقة والشفافية -->
+    <section id="process" class="py-16 md:py-24 bg-[#E5E7EB]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 text-[#1A4D2E]">
+                خطوات الإنجاز (بأقل جهد منك)
+            </h2>
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <!-- الخطوة 1 -->
+                <div class="p-4">
+                    <div class="text-5xl font-extrabold mb-3 text-[#D32F2F]">1</div>
+                    <p class="text-xl font-semibold mb-2 text-gray-800">تواصلك واستماعنا</p>
+                    <p class="text-gray-600 text-sm">تشاركنا تفاصيل طلبك كاملاً.</p>
+                </div>
+                <!-- الخطوة 2 -->
+                <div class="p-4">
+                    <div class="text-5xl font-extrabold mb-3 text-[#D32F2F]">2</div>
+                    <p class="text-xl font-semibold mb-2 text-gray-800">الصياغة والتنقيح</p>
+                    <p class="text-gray-600 text-sm">نكتب المعروض باحترافية حتى يرضيك.</p>
+                </div>
+                <!-- الخطوة 3 -->
+                <div class="p-4">
+                    <div class="text-5xl font-extrabold mb-3 text-[#D32F2F]">3</div>
+                    <p class="text-xl font-semibold mb-2 text-gray-800">الاعتماد والتسليم</p>
+                    <p class="text-gray-600 text-sm">تعتمد المعروض بصيغة PDF أو Word.</p>
+                </div>
+                <!-- الخطوة 4 -->
+                <div class="p-4">
+                    <div class="text-5xl font-extrabold mb-3 text-[#D32F2F]">4</div>
+                    <p class="text-xl font-semibold mb-2 text-gray-800">الرفع الإلكتروني</p>
+                    <p class="text-gray-600 text-sm">إمكانية رفع الطلب للجهة المعنية (اختياري).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الشهادات (Testimonials) - تعزيز الثقة الاجتماعية -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 text-[#1A4D2E]">
+                آراء عملائنا الكرام
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- شهادة 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-[#FBC02D]">
+                    <p class="text-gray-700 italic mb-4">
+                        "احترافية عالية وسرعة في الرد. وصلتني الشكوى مصاغة بشكل لم أتوقعه. أنجزت المهمة وشكراً."
+                    </p>
+                    <p class="text-sm font-bold text-[#1A4D2E]">- سعود ا.</p>
+                </div>
+                <!-- شهادة 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-[#FBC02D]">
+                    <p class="text-gray-700 italic mb-4">
+                        "كان المعروض معقدًا، لكن أبو مشعل لخصه ببراعة ووضوح. الخدمة الإلكترونية سهّلت علي الكثير."
+                    </p>
+                    <p class="text-sm font-bold text-[#1A4D2E]">- نورة م.</p>
+                </div>
+                <!-- شهادة 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-[#FBC02D]">
+                    <p class="text-gray-700 italic mb-4">
+                        "دقة في المواعيد، والأهم من ذلك، الصياغة القانونية كانت قوية جداً. أنصح بالتعامل معه."
+                    </p>
+                    <p class="text-sm font-bold text-[#1A4D2E]">- خالد ف.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال (Contact) - دعوة للعمل أخيرة -->
+    <section id="contact" class="py-16 md:py-24 bg-[#1A4D2E] text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">
+                هل أنت مستعد لإنجاز معروضك؟
+            </h2>
+            <p class="text-xl mb-8 text-gray-200">
+                تواصل معنا مباشرة عبر الواتساب أو الاتصال الهاتفي لنبدأ في صياغة طلبك.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-8 md:space-x-reverse">
+                <!-- زر الواتساب -->
+                <a href="https://wa.me/966553630695" target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-xl text-lg transition duration-300 shadow-xl">
+                    واتساب: 0553630695
+                </a>
+                <!-- زر الاتصال -->
+                <a href="tel:0553630695" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-xl text-lg transition duration-300 shadow-xl">
+                    📞 اتصال: 0553630695
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer class="bg-[#113a22] py-8 text-center text-gray-300">
+        <div class="container mx-auto px-4">
+            <p class="mb-2 text-sm">جميع الحقوق محفوظة &copy; 2024 أبو مشعل للخدمات الخطابية.</p>
+            <p class="text-xs">تصميم وإنجاز بأيدي محترفة.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
